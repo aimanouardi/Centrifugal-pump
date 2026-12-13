@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380">
+<defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+    .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+    .axis { stroke: #64748b; stroke-width: 1.3; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+    .lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+    .lblb { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0f172a; }
+    .ann { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 600; }
+  </style>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+  <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="900" height="380" rx="8"/>
+<text class="title" x="24" y="32">Velocity Triangles — Section 1 (Blade Inlet) &amp; Section 2 (Blade Outlet)</text>
+<text class="sub" x="24" y="50">z = 8 blades · β1b = 22.53° · β2b = 28.11° · Degree of reaction ε = 0.678</text>
+<rect x="30" y="70" width="390" height="285" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text class="lblb" x="48" y="94">Section 1 — Blade Inlet (D1_msl = 79.03 mm)</text>
+<line x1="70.0" y1="290.0" x2="330.0" y2="290.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)"/>
+<line x1="70.0" y1="290.0" x2="70.0" y2="209.4" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-g)"/>
+<line x1="330.0" y1="290.0" x2="70.0" y2="209.4" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-r)"/>
+<text class="ann" x="200.0" y="310.0" text-anchor="middle" fill="#2563eb">u1 = 6.02 m/s</text>
+<text class="ann" x="78.0" y="249.7" fill="#059669">c1 = c1m = 1.87 m/s</text>
+<text class="ann" x="212.0" y="237.7" fill="#dc2626">w1 = 4.87 m/s (β1b = 22.53°)</text>
+<rect x="445" y="70" width="425" height="285" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text class="lblb" x="463" y="94">Section 2 — Blade Outlet (D2 = 253.0 mm)</text>
+<line x1="475.0" y1="290.0" x2="830.0" y2="290.0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)"/>
+<line x1="475.0" y1="290.0" x2="760.3" y2="252.8" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-g)"/>
+<line x1="830.0" y1="290.0" x2="760.3" y2="252.8" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-r)"/>
+<line x1="760.3" y1="290.0" x2="760.3" y2="252.8" stroke="#d97706" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text class="ann" x="652.5" y="310.0" text-anchor="middle" fill="#2563eb">u2 = 19.27 m/s (slip u2sf = 3.09 m/s)</text>
+<text class="ann" x="582.6" y="253.4" fill="#059669">c2 = 15.62 m/s (c2u = 15.49)</text>
+<text class="ann" x="858.0" y="242.8" text-anchor="end" fill="#dc2626">w2 = 4.29 m/s (β2b = 28.11°)</text>
+<text class="lbl" x="754.3" y="278.0" text-anchor="end" fill="#d97706">c2m = 2.02</text>
+</svg>

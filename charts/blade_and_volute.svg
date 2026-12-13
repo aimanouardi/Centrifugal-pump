@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520">
+<defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+    .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+    .axis { stroke: #64748b; stroke-width: 1.3; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+    .lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+    .lblb { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0f172a; }
+    .ann { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 600; }
+  </style>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+  <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="880" height="520" rx="8"/>
+<text class="title" x="24" y="32">Hydraulic Plan Layout — Impeller z = 8 Blades (G¹ Double-Arc) + Spiral Volute</text>
+<text class="sub" x="24" y="50">D2 = 253 mm · D3 = 278 mm · Cutwater θ3 = 32.08° · Throat Ø46.23 mm</text>
+<circle cx="400.0" cy="275.0" r="147.2" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5,4"/>
+<circle cx="400.0" cy="275.0" r="133.9" fill="#fef3c7" fill-opacity="0.35" stroke="#b45309" stroke-width="1.8"/>
+<circle cx="400.0" cy="275.0" r="51.9" fill="#ffffff" stroke="#b45309" stroke-width="1.2" stroke-dasharray="3,3"/>
+<circle cx="400.0" cy="275.0" r="13.8" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<polyline fill="none" stroke="#92400e" stroke-width="3.0" stroke-linecap="round" points="378.4,261.5 378.6,258.6 379.1,255.8 379.8,253.0 380.7,250.2 381.9,247.6 383.3,245.1 384.9,242.7 386.8,240.5 388.8,238.4 390.9,236.5 393.3,234.9 395.7,233.4 402.3,230.2 409.0,227.4 416.0,225.1 423.0,223.4 430.2,222.1 437.5,221.4 444.7,221.2 452.0,221.5 459.3,222.3 466.4,223.6 473.5,225.5 480.4,227.8 487.1,230.7 493.6,234.0 499.8,237.7 505.8,242.0 511.4,246.6 516.7,251.6 521.6,257.0 526.2,262.7 530.3,268.7 533.9,275.0"/>
+<polyline fill="none" stroke="#92400e" stroke-width="3.0" stroke-linecap="round" points="375.2,280.7 373.3,278.5 371.6,276.2 370.1,273.7 368.9,271.1 367.9,268.4 367.1,265.7 366.5,262.8 366.2,260.0 366.2,257.1 366.4,254.2 366.9,251.4 367.6,248.6 369.9,241.7 372.7,235.0 376.0,228.5 379.8,222.2 384.0,216.2 388.6,210.6 393.6,205.3 398.9,200.4 404.6,195.8 410.7,191.7 416.9,188.0 423.5,184.8 430.2,182.1 437.2,179.8 444.3,178.1 451.4,176.8 458.7,176.1 466.0,175.9 473.3,176.2 480.5,177.1 487.7,178.4 494.7,180.3"/>
+<polyline fill="none" stroke="#92400e" stroke-width="3.0" stroke-linecap="round" points="386.5,296.6 383.6,296.4 380.8,295.9 378.0,295.2 375.2,294.3 372.6,293.1 370.1,291.7 367.7,290.1 365.5,288.2 363.4,286.2 361.5,284.1 359.9,281.7 358.4,279.3 355.2,272.7 352.4,266.0 350.1,259.0 348.4,252.0 347.1,244.8 346.4,237.5 346.2,230.3 346.5,223.0 347.3,215.7 348.6,208.6 350.5,201.5 352.8,194.6 355.7,187.9 359.0,181.4 362.7,175.2 367.0,169.2 371.6,163.6 376.6,158.3 382.0,153.4 387.7,148.8 393.7,144.7 400.0,141.1"/>
+<polyline fill="none" stroke="#92400e" stroke-width="3.0" stroke-linecap="round" points="405.7,299.8 403.5,301.7 401.2,303.4 398.7,304.9 396.1,306.1 393.4,307.1 390.7,307.9 387.8,308.5 385.0,308.8 382.1,308.8 379.2,308.6 376.4,308.1 373.6,307.4 366.7,305.1 360.0,302.3 353.5,299.0 347.2,295.2 341.2,291.0 335.6,286.4 330.3,281.4 325.4,276.1 320.8,270.4 316.7,264.3 313.0,258.1 309.8,251.5 307.1,244.8 304.8,237.8 303.1,230.7 301.8,223.6 301.1,216.3 300.9,209.0 301.2,201.7 302.1,194.5 303.4,187.3 305.3,180.3"/>
+<polyline fill="none" stroke="#92400e" stroke-width="3.0" stroke-linecap="round" points="421.6,288.5 421.4,291.4 420.9,294.2 420.2,297.0 419.3,299.8 418.1,302.4 416.7,304.9 415.1,307.3 413.2,309.5 411.2,311.6 409.1,313.5 406.7,315.1 404.3,316.6 397.7,319.8 391.0,322.6 384.0,324.9 377.0,326.6 369.8,327.9 362.5,328.6 355.3,328.8 348.0,328.5 340.7,327.7 333.6,326.4 326.5,324.5 319.6,322.2 312.9,319.3 306.4,316.0 300.2,312.3 294.2,308.0 288.6,303.4 283.3,298.4 278.4,293.0 273.8,287.3 269.7,281.3 266.1,275.0"/>
+<polyline fill="none" stroke="#92400e" stroke-width="3.0" stroke-linecap="round" points="424.8,269.3 426.7,271.5 428.4,273.8 429.9,276.3 431.1,278.9 432.1,281.6 432.9,284.3 433.5,287.2 433.8,290.0 433.8,292.9 433.6,295.8 433.1,298.6 432.4,301.4 430.1,308.3 427.3,315.0 424.0,321.5 420.2,327.8 416.0,333.8 411.4,339.4 406.4,344.7 401.1,349.6 395.4,354.2 389.3,358.3 383.1,362.0 376.5,365.2 369.8,367.9 362.8,370.2 355.7,371.9 348.6,373.2 341.3,373.9 334.0,374.1 326.7,373.8 319.5,372.9 312.3,371.6 305.3,369.7"/>
+<polyline fill="none" stroke="#92400e" stroke-width="3.0" stroke-linecap="round" points="413.5,253.4 416.4,253.6 419.2,254.1 422.0,254.8 424.8,255.7 427.4,256.9 429.9,258.3 432.3,259.9 434.5,261.8 436.6,263.8 438.5,265.9 440.1,268.3 441.6,270.7 444.8,277.3 447.6,284.0 449.9,291.0 451.6,298.0 452.9,305.2 453.6,312.5 453.8,319.7 453.5,327.0 452.7,334.3 451.4,341.4 449.5,348.5 447.2,355.4 444.3,362.1 441.0,368.6 437.3,374.8 433.0,380.8 428.4,386.4 423.4,391.7 418.0,396.6 412.3,401.2 406.3,405.3 400.0,408.9"/>
+<polyline fill="none" stroke="#92400e" stroke-width="3.0" stroke-linecap="round" points="394.3,250.2 396.5,248.3 398.8,246.6 401.3,245.1 403.9,243.9 406.6,242.9 409.3,242.1 412.2,241.5 415.0,241.2 417.9,241.2 420.8,241.4 423.6,241.9 426.4,242.6 433.3,244.9 440.0,247.7 446.5,251.0 452.8,254.8 458.8,259.0 464.4,263.6 469.7,268.6 474.6,273.9 479.2,279.6 483.3,285.7 487.0,291.9 490.2,298.5 492.9,305.2 495.2,312.2 496.9,319.3 498.2,326.4 498.9,333.7 499.1,341.0 498.8,348.3 497.9,355.5 496.6,362.7 494.7,369.7"/>
+<circle cx="524.7" cy="196.8" r="7.3" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<circle cx="507.3" cy="167.7" r="8.7" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<circle cx="400.0" cy="118.0" r="12.2" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<circle cx="286.7" cy="161.7" r="15.0" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<circle cx="237.1" cy="275.0" r="17.3" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<circle cx="283.3" cy="391.7" r="19.3" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<circle cx="400.0" cy="442.1" r="21.2" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<circle cx="519.4" cy="394.4" r="22.9" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<circle cx="570.5" cy="275.0" r="24.5" fill="#bfdbfe" fill-opacity="0.3" stroke="#2563eb" stroke-width="1.1"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2.0" stroke-dasharray="5,3" points="524.7,196.8 507.3,167.7 400.0,118.0 286.7,161.7 237.1,275.0 283.3,391.7 400.0,442.1 519.4,394.4 570.5,275.0"/>
+<polyline fill="none" stroke="#1e3a8a" stroke-width="2.4" points="530.9,193.0 513.5,161.5 400.0,105.8 276.1,151.1 219.8,275.0 269.6,405.4 400.0,463.3 535.6,410.6 595.0,275.0"/>
+<polygon points="546.1,275.0 595.0,275.0 604.9,89.7 536.1,89.7" fill="#dbeafe" fill-opacity="0.55" stroke="#1e3a8a" stroke-width="2.0"/>
+<text class="ann" x="570.5" y="79.7" text-anchor="middle" fill="#1e3a8a">DN65 Discharge</text>
+<rect x="640" y="95" width="215" height="170" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text class="lblb" x="655" y="118">Key Parameters</text>
+<text class="lbl" x="655" y="140">• Impeller D2: 253.0 mm</text>
+<text class="lbl" x="655" y="158">• Base circle D3: 278.0 mm</text>
+<text class="lbl" x="655" y="176">• Blades z = 8 (t = 3.0 mm)</text>
+<text class="lbl" x="655" y="194">• R_arc_out: 96.2 mm</text>
+<text class="lbl" x="655" y="212">• R_arc_in: 31.2 mm</text>
+<text class="lbl" x="655" y="230">• Wrap angle: 95.8°</text>
+<text class="lbl" x="655" y="248">• Volute throat: Ø46.23 mm</text>
+</svg>

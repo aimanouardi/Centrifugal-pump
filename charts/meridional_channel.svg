@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440">
+<defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+    .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+    .axis { stroke: #64748b; stroke-width: 1.3; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+    .lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+    .lblb { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0f172a; }
+    .ann { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 600; }
+  </style>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+  <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="880" height="440" rx="8"/>
+<text class="title" x="24" y="32">Impeller Meridional Channel — D0 = 98 mm · D2 = 253 mm · b2 = 9.2 mm</text>
+<text class="sub" x="24" y="50">r_cvt = 45.54 mm · r_msl = 63.54 mm · l_msl = 131.77 mm · Leading edge θ1 = 30.0°</text>
+<line x1="70" y1="380.0" x2="840" y2="380.0" stroke="#64748b" stroke-width="1.4" stroke-dasharray="10,4,2,4"/>
+<text class="lbl" x="835" y="374.0" text-anchor="end">Rotation axis Z</text>
+<polygon points="140.0,351.7 178.6,350.3 216.1,346.1 251.9,339.5 285.3,330.9 316.0,320.5 343.7,308.8 368.4,296.0 390.0,282.4 408.6,268.0 424.1,253.1 436.6,237.7 445.8,222.1 451.9,206.2 454.8,190.3 454.6,174.5 449.1,105.0 407.4,105.0 402.0,174.5 398.5,187.5 392.0,200.1 382.5,212.2 370.1,223.6 355.1,234.0 337.8,243.3 318.4,251.5 297.4,258.2 275.2,263.6 252.3,267.7 229.2,270.4 206.2,272.1 183.7,273.0 161.7,273.4 140.0,273.5" fill="#dbeafe" fill-opacity="0.55" stroke="none"/>
+<polyline fill="none" stroke="#1e3a8a" stroke-width="2.6" points="140.0,351.7 178.6,350.3 216.1,346.1 251.9,339.5 285.3,330.9 316.0,320.5 343.7,308.8 368.4,296.0 390.0,282.4 408.6,268.0 424.1,253.1 436.6,237.7 445.8,222.1 451.9,206.2 454.8,190.3 454.6,174.5 449.1,105.0"/>
+<polyline fill="none" stroke="#1e3a8a" stroke-width="2.6" points="140.0,273.5 161.7,273.4 183.7,273.0 206.2,272.1 229.2,270.4 252.3,267.7 275.2,263.6 297.4,258.2 318.4,251.5 337.8,243.3 355.1,234.0 370.1,223.6 382.5,212.2 392.0,200.1 398.5,187.5 402.0,174.5 407.4,105.0"/>
+<polyline fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" points="140.0,262.6 159.3,262.6 179.0,262.4 199.2,261.8 219.9,260.5 240.9,258.3 261.9,254.8 282.2,250.2 301.6,244.2 319.4,236.9 335.5,228.6 349.4,219.2 360.9,208.9 369.8,197.9 376.0,186.4 379.3,174.5 384.7,105.0"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6,4" points="140.0,312.6 170.1,311.9 199.9,309.6 229.1,305.8 257.2,300.7 284.1,294.1 309.4,286.2 332.9,277.1 354.2,266.9 373.2,255.7 389.6,243.5 403.3,230.7 414.2,217.2 422.0,203.2 426.7,188.9 428.3,174.5 428.3,105.0"/>
+<line x1="316.0" y1="320.5" x2="252.3" y2="267.7" stroke="#ea580c" stroke-width="2.8"/>
+<circle cx="284.1" cy="294.1" r="4.5" fill="#ea580c"/>
+<text class="ann" x="262.3" y="261.7" fill="#ea580c">Leading edge (θ1=30°, b1=28.1 mm)</text>
+<line x1="449.1" y1="105.0" x2="407.4" y2="105.0" stroke="#059669" stroke-width="2.5"/>
+<text class="ann" x="461.1" y="109.0" fill="#059669">Outlet R2 = 126.5 mm (b2 = 9.2 mm)</text>
+<text class="ann" x="130.0" y="265.5" text-anchor="end" fill="#1e3a8a">R0 = 49.0 mm</text>
+<text class="ann" x="130.0" y="355.7" text-anchor="end" fill="#1e3a8a">R_hu = 13.0 mm</text>
+</svg>
