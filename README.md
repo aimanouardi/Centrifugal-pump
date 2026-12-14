@@ -80,7 +80,6 @@ python analysis/generate_pump_charts.py
 - **Full Design & Calculation Report:** [docs/Centrifugal_Pump_Engineering_Technical_Report.md](docs/Centrifugal_Pump_Engineering_Technical_Report.md) · **[PDF Version](docs/Centrifugal_Pump_Engineering_Technical_Report.pdf)**
 - **SolidWorks 3D Assembly & 11 Parts:** [cad/Pompa_Centrifuga.SLDASM](cad/Pompa_Centrifuga.SLDASM) (and parts in [cad/](cad/))
 - **Neutral STEP AP214 Models (for ANSYS, OpenFOAM, or any CAD):** [exports/STEP/](exports/STEP/)
-- **Individual CAD Mass & BOM Sheets:** [docs/spec_reports/Pompa_Centrifuga_SpecReport.md](docs/spec_reports/Pompa_Centrifuga_SpecReport.md) (and all 11 part sheets in [docs/spec_reports/](docs/spec_reports/))
 
 ### Repository Layout
 
@@ -100,8 +99,7 @@ Pompa_Centrifuga_Q13_H20/
 ├── renders/                                               # 4 Full HD renders (front, rear, X-Ray, Back Pull-Out exploded)
 └── docs/
     ├── Centrifugal_Pump_Engineering_Technical_Report.md   # Complete engineering report & bibliography
-    ├── Centrifugal_Pump_Engineering_Technical_Report.pdf  # Printable PDF version
-    └── spec_reports/                                      # Per-part & assembly CAD mass/BOM reports
+    └── Centrifugal_Pump_Engineering_Technical_Report.pdf  # Printable PDF version
 ```
 
 ---
